@@ -1,0 +1,169 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "A seven-row construction of lattice polygons with distinct side lengths",
+    "description": "For every integer n at least 359509 there exists a closed chain of n integer edge vectors with strict clockwise support at all nonincident vertices, pairwise distinct squared lengths and area at most (955206967147007 / 34848147178744662) n³ + (10¹⁸ / (12 · 359506²)) n². There is also a bound with leading coefficient 955206967147007 / 34848147178744662 + 1/d for each positive integer d and all n at least 10⁶d. Area is half the clockwise shoelace sum. The upper limit for the minimum follows by taking minima and then letting d grow. Existence and optimality of a limiting constant remain open here.",
+    "authors": [
+      "Ranbaixin"
+    ],
+    "responsible_maintainers": [
+      "Ranbaixin"
+    ],
+    "license": "Apache-2.0"
+  },
+  "classification": {
+    "arxiv": [
+      "math.MG"
+    ],
+    "msc2020": [
+      "52B20"
+    ]
+  },
+  "sources": [
+    {
+      "type": "original-proof",
+      "title": "A seven-row construction of lattice polygons with distinct side lengths",
+      "authors": [
+        "Ranbaixin"
+      ],
+      "location": "README.md",
+      "relationship": "other",
+      "note": "An AI-assisted proof developed from project notes. No claim of historical priority is made."
+    },
+    {
+      "type": "web discussion",
+      "relationship": "background",
+      "title": "Smallest convex lattice n-gon with all side lengths different?",
+      "id": "https://mathoverflow.net/questions/519868",
+      "note": "Area is half the clockwise shoelace sum. The upper limit for the minimum follows by taking minima and then letting d grow. Existence and optimality of a limiting constant remain open here.",
+      "contributors": [
+        {
+          "name": "wonju8888",
+          "role": "problem proposer"
+        }
+      ]
+    }
+  ],
+  "related_formalizations": [],
+  "status": {
+    "scope": "For every integer n at least 359509 there exists a closed chain of n integer edge vectors with strict clockwise support at all nonincident vertices, pairwise distinct squared lengths and area at most (955206967147007 / 34848147178744662) n³ + (10¹⁸ / (12 · 359506²)) n². There is also a bound with leading coefficient 955206967147007 / 34848147178744662 + 1/d for each positive integer d and all n at least 10⁶d.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "main_results": [
+      {
+        "file": "Solution.lean",
+        "declaration": "SevenRows.sevenRowFamily",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json"
+      },
+      {
+        "file": "Solution.lean",
+        "declaration": "SevenRows.leadingCoefficient",
+        "sorry_count": 0,
+        "axioms": [
+          "propext"
+        ],
+        "comparator_config": "comparator.json"
+      },
+      {
+        "file": "Solution.lean",
+        "declaration": "SevenRows.allOrders",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json"
+      },
+      {
+        "file": "Solution.lean",
+        "declaration": "SevenRows.latticePolygons",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json"
+      },
+      {
+        "file": "Solution.lean",
+        "declaration": "SevenRows.eventualUpper",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json"
+      }
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "framework": "OpenAI Codex",
+        "models": [
+          "gpt-6.3-astra (max)"
+        ],
+        "tool_setup": "Automated mathematical development, Lean authorship, compilation, and separate agent review.",
+        "prompting_notes": "A dedicated session developed the argument. Codex coordinated the formalization, checked the statements and ran local tests. A different session examined the mathematical scope and exact Lean inputs. The accompanying exposition was edited to separate the formal results from the motivating problem."
+      }
+    ],
+    "notes": "The statement, argument, Lean code, and exposition were prepared with AI assistance. Earlier project notes were also AI-assisted. The human role is project direction and control of publication decisions."
+  },
+  "fidelity": {
+    "divergences": "Area is half the clockwise shoelace sum. The upper limit for the minimum follows by taking minima and then letting d grow. Existence and optimality of a limiting constant remain open here. Challenge.lean contains comparison templates. All proofs are in Solution.lean."
+  },
+  "review": {
+    "status": "self-assessed",
+    "notes": "The listed targets passed a local six-kernel Comparator replay. A separate automated referee examined the fixed Lean sources and a pre-publication manuscript. Only the stated formal core is included as a verified result. No human peer review or endorsement by a registry is claimed."
+  },
+  "alignment": {
+    "namespace": "SevenRows",
+    "statements": [
+      {
+        "source": "README.md, Verified declarations, SevenRows.sevenRowFamily",
+        "lean": "SevenRows.sevenRowFamily",
+        "module": "Solution",
+        "status": "proved"
+      },
+      {
+        "source": "README.md, Verified declarations, SevenRows.leadingCoefficient",
+        "lean": "SevenRows.leadingCoefficient",
+        "module": "Solution",
+        "status": "proved"
+      },
+      {
+        "source": "README.md, Verified declarations, SevenRows.allOrders",
+        "lean": "SevenRows.allOrders",
+        "module": "Solution",
+        "status": "proved"
+      },
+      {
+        "source": "README.md, Verified declarations, SevenRows.latticePolygons",
+        "lean": "SevenRows.latticePolygons",
+        "module": "Solution",
+        "status": "proved"
+      },
+      {
+        "source": "README.md, Verified declarations, SevenRows.eventualUpper",
+        "lean": "SevenRows.eventualUpper",
+        "module": "Solution",
+        "status": "proved"
+      }
+    ]
+  }
+}
